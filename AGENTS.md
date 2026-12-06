@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Decisions
+- AI calls live in src/lib/studio.functions.ts via @lovable.dev/ai-gateway (server only) — keeps the gateway key off the client.
+- Generated videos/images are returned to the browser as data URLs, not stored — no backend yet; add Cloud storage if history is needed.
